@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "metricspelete",
+        "uuid": 18645484,
+        "checksum": "bdzoep"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
